@@ -1,0 +1,75 @@
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #ffe6cc; 
+}
+
+section {
+    padding: 20px;
+}
+
+.recipe-card {
+    background-color: #fff7f0;
+    border-radius: 8px;
+    overflow-y: scroll;
+    margin-bottom: 20px;
+    box-shadow: 10px 5px 5px rgb(92, 90, 90);
+    height: 500px;
+}
+
+.recipe-card img {
+    width: 100%;
+    height: auto;
+    border-bottom: 1px solid #ffdab9; 
+}
+
+.recipe-card h2 {
+    color: #e74c3c;
+    padding: 10px;
+    margin: 0;
+}
+
+.recipe-card p {
+    color: #8e8e8e; 
+    padding: 10px;
+    margin: 0;
+}
+
+.clearfix{
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    display: grid;
+    gap: 10px;
+}
+
+.title-bar{
+    display: inline-flex;
+    flex-direction: row;
+    gap: 50px;
+    text-align: center;
+    background-color: rgb(223, 127, 24);
+    width: 100%;
+}
+
+li{
+    list-style: none;
+    margin-top: 35px;
+    margin-left: 150px;
+}
+li a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+a:hover{
+    color: aquamarine;
+}
+.name{
+    background-color: black;
+    color: white;
+    padding-right: 30px;
+    padding-left: 30px;
+    
+    margin-right: 50px
+}
